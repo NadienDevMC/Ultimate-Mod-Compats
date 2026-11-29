@@ -1,0 +1,6 @@
+{
+  "parent": "umc:item/marrow_longbow",
+  "textures": {
+    "layer0": "umc:item/marrow_longbow_pulling_1"
+  }
+}

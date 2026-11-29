@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:frostsong_staff"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:breeze_rod"
+    },
+    "C": {
+      "item": "umc:mutant_cult_lovato_core"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "I": {
+      "item": "minecraft:blue_ice"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "EIE",
+    "NCN",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:frostsong_staff"
+  }
+}

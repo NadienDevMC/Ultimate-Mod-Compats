@@ -14,6 +14,7 @@ import nadiendev.umc.foregoing.ForegoingRegistry;
 import nadiendev.umc.functionalstorage.FunctionalStorageFractalTabs;
 import nadiendev.umc.functionalstorage.FunctionalStorageRegistry;
 import nadiendev.umc.solarflux.SolarFluxFractalTabs;
+import nadiendev.umc.mutants.MutantsFractalTabs;
 import nadiendev.umc.solarflux.SolarFluxRegistry;
 import nadiendev.umc.thaumaturge.ThaumaturgeFractalTabs;
 import nadiendev.umc.thaumaturge.ThaumaturgeRegistry;
@@ -100,6 +101,9 @@ public final class UmcFractalTabs {
         }
         if (CompatSwitches.enabled(CompatSwitches.FUNCTIONAL_STORAGE)) {
             SUBTABS.add(FunctionalStorageFractalTabs.build(parent));
+        }
+        if (CompatSwitches.enabled(CompatSwitches.MUTANTS)) {
+            SUBTABS.add(MutantsFractalTabs.build(parent));
         }
         if (SUBTABS.isEmpty() || !FMLEnvironment.production) {
             SUBTABS.add(exampleSubTab(parent));

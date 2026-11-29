@@ -1,6 +1,35 @@
-# Changelog
+# ⚡ Ultimate Mod Compats — Changelog
 
-## 1.0.2 - 2026-11-15
+## 🚀 [1.0.3-1.21.1] 28/11/2026 22:55
+
+### Additions
+- Mutants compatibility for Mutant Monsters (switch `compat.items.mutants.enabled` in `umc.toml`). Every mutant can replace its normal mob with a 1% chance when it spawns.
+- 16 new mutant creatures: Wither Skeleton (built on the Mutant Skeleton), Husk, Frozen Zombie and Jungle Zombie (built on the Mutant Zombie), Blaze, Shulker, Hoglin, Iron Golem, Wolf, Axolotl, Cat, Bat, Drowned, Spider, Ravager and Warden. The Ravager and the Warden are mini bosses with a boss bar, and the Ravager can join raids.
+- Friendly mutants: Mythical A turns an iron golem, wolf, axolotl, cat or ocelot into a tamed mutant. Formula Y and Compound Z mutate hostile mobs.
+- 9 mutant bosses: the Void Colossus (Wither Storm model), the End Hydra (Ender Dragon) and, with Twilight Forest, the mutant Naga, Lich, Minoshroom, Hydra, Ur-Ghast, Snow Queen and Thor in the Final Castle.
+- With Ultimate Bosses installed, a mutant version of each of its 18 bosses.
+- Kill scaling: every time a player kills a kind of mutant, the next ones of that kind have 10% more health and damage against them, up to +100%. With FTB Teams, the whole party shares the count.
+- Every mutant has a special drop (0.1% chance when a player kills it) that makes a unique late game item: 42 weapons, tools, armor pieces and charms with their own powers.
+- Thor's Mace and Pikachu's Attack Mace: the 3D Mjölnir, thrown with use, it comes back and chains lightning. Pikachu's Attack Mace is sold by the Wandering Trader.
+- Infinity Gauntlet, dropped by the Mutant Pikachu Empresario, and the six Infinity Stones, dropped by mutants (0.1%). Set the stones in the gauntlet at the crafting table, wear it in the chestplate slot and press G (or right click with an empty hand) to snap: every living thing within 15 chunks turns to dust. It protects like four netherite and two diamond sets, is unbreakable, takes chestplate enchantments and has a 60 s cooldown (`infinity_gauntlet_cooldown_seconds`); killing players can be turned off (`infinity_gauntlet_kills_players`).
+- 3D armors for the mutant armor pieces (Golden Protector, Nether Fortress, Invaderling and Royal Guard models).
+- Animated textures for the mutant swords (shine, and frost, fire, wither, venom or water effects).
+- 4 Mystical Agriculture crops for the Thaumaturge Tech Compats metals: crimson, fibric, rifting and salis. Their seeds are made from the metal blocks.
+- JEI: the empty and full gauntlet, examples of setting the stones and info pages for the gauntlet and the stones.
+
+### Fixes
+-
+
+### Changes
+- Optional dependency on FTB Teams.
+- Credits for the CC-BY models used (Wither Storm, mutant Ravager and Warden, armors, Infinity Gauntlet and stones) in the description.
+
+### Lineas de codigo cambiadas
++72435 −56
+
+## 🚀 [1.0.2-1.21.1] 15/11/2026 21:01
+
+### Additions
 
 - 12 new Mystical Agriculture crops for the Ultimate Armoury materials that had no seeds yet: amberite, lustrous dust, tenebrite, gorium, luminite, viridite, osmirite, umbrite, ionite, pyrestone crystal, aurelite crystal and infernium They only load when Ultimate Armoury is installed.
 - 9 more crops for materials of Advanced AE, Extended AE, Excessive Utilities and vanilla glass: quantum infused dust, quantum alloy, entro ingot, unstable ingot, enchanted ingot, demon ingot, evil infused iron, bedrockium ingot and glass (85 crops in total). The tier 6 ones are made from blocks, bedrockium is tier 10 and glass tier 3.
@@ -24,31 +53,18 @@
 - The tags of the game (logs, planks, leaves, flowers...) no longer fail to load when a mod this one adds to them is not installed: its entries are optional.
 - The game no longer fails to start without Mystical Agriculture.
 
-## 1.0.2 (Español)
+### Fixes
+-
 
-- 12 cultivos nuevos de Mystical Agriculture para los materiales de Ultimate Armoury que aún no tenían semillas: amberita, polvo lustroso, tenebrita, gorio, luminita, viridita, osmirita, umbrita, ionita, cristal de pirestona, cristal de aurelita e infernium Solo se cargan si Ultimate Armoury está instalado.
-- 9 cultivos más para materiales de Advanced AE, Extended AE, Excessive Utilities y el vidrio vanilla: polvo infundido cuántico, aleación cuántica, lingote de entro, lingote inestable, lingote encantado, lingote demoníaco, hierro infundido con maldad, lingote de bedrockium y vidrio (85 cultivos en total). Los de nivel 6 se hacen con bloques, el bedrockium es de nivel 10 y el vidrio de nivel 3.
-- La esencia de los cultivos de cristales de Thaumaturge ahora da el cristal de vis de su aspecto en vez del cristal bruto.
-- Todos los cultivos teñidos tienen sus propias texturas de semilla, esencia y flor, con el color del material que fabrican.
-- El cultivo Elevatium ahora usa el lingote de ascendium de Ultimate Armoury (`ultimatearmoury:ascendium_ingot`) en vez de un ítem de KubeJS.
-- Una sola pestaña creativa hecha con Fractal, con las subpestañas Semillas, Altares, Pedestales, Brujeria, Esencias, Cristales, Maquinas y Mesas, y solo el nombre del mod arriba. La subpestaña Ejemplo solo sale sin ninguna compatibilidad instalada, y siempre en desarrollo.
-- Cada compatibilidad se carga solo si su mod está instalado, y ninguna es obligatoria.
-- Dependencias: Maven oficial cuando el mod lo tiene (Mystical Agriculture y sus addons, Applied Energistics 2, GuideME, Create, Kotlin for Forge, Fractal) y CurseMaven al final para el resto, incluido Thaumaturge. `neoforge.mods.toml` usa `[${mod_version},)` en todas las dependencias.
-- Compatibilidades para los materiales de Ultimate Armoury (mushashite, joanfoite, nadienite) y los de Allthemodium (allthemodium, vibranium, unobtainium, piglich), cada una con su subpestaña creativa y su interruptor en `umc.toml` (`compat.items.<nombre>.enabled`):
-  - EnderIO: bolas de molienda, capacitores y conductos de energía, ítems y fluidos, con dos recetas para los conductos.
-  - Industrial Foregoing: mejoras de rango, velocidad, eficiencia y procesamiento.
-  - Thaumaturge: puntas y varas de varita.
-  - Ars Nouveau: jarras de fuente.
-  - Solar Flux Reborn: paneles solares, espejos y revestimientos.
-  - Functional Storage: siete mejoras de almacenamiento de x64 a x30000 que se suman entre sí en vez de multiplicarse, y cajones normales de las maderas de vanilla y de otros mods con los tablones al frente y el tronco en el resto.
-- Cultivos: el cristal de entro solo se hace con el anillo de esencia de entro, la esencia del lingote de entro da polvo y lingotes, la nadienite usa su bloque 1x, ya no se usan los bloques de AllTheCompressed, y se arreglan la semilla gorda de entro y los colores de Mercurio, quicksilver y salis mundus.
-- Una tecla (J por defecto, en Controles) muestra y oculta el cuadro de las infusiones espirituales en la esquina de la pantalla.
-- Dependencias opcionales nuevas: Allthemodium, AllTheCompressed y XyCraft, Solar Flux Reborn y HammerLib.
-- Enchanted y GeckoLib son opcionales: sin ninguna de las opcionales el juego abre con solo NeoForge y Fractal, y la pestaña creativa solo tiene la subpestaña Ejemplo. Las criaturas, el mundo espiritual y los crafteos (la brujería) solo se cargan si Enchanted está instalado, y los datos del mundo espiritual y de las criaturas se desactivan sin él, así se puede crear y abrir un mundo.
-- Las etiquetas del juego (troncos, tablones, hojas, flores...) ya no fallan al cargar cuando no está instalado un mod que este les agrega: sus entradas son opcionales.
-- El juego ya no falla al iniciar sin Mystical Agriculture.
+### Changes
+-
 
-## 1.0.1 - 2026-11-02
+### Lineas de codigo cambiadas
++19064 −789
+
+## 🚀 [1.0.1-1.21.1] 02/11/2026 22:48
+
+### Additions
 
 - Mystical Agriculture tier system: infusion and awakening altars, pedestals, essence vessels, seed reprocessors and furnaces from level 1 to 10, upgraded in the altar of the previous level.
 - Tiered infusion crystals (the Master Infusion Crystal also works in their place) and a new Master Infusion Crystal recipe. The original crystal and essence recipes of Mystical Agriculture, Agradditions and Extended Tier are replaced.
@@ -59,18 +75,18 @@
 - AgriCraft ReReloaded plants for every crop.
 - CurseForge workflow: the file name is the jar name without `.jar` and the metadata is sent as a plain form string.
 
-## 1.0.1 (Español)
+### Fixes
+-
 
-- Sistema de tiers de Mystical Agriculture: altares de infusión y del despertar, pedestales, recipientes de esencia, reprocesadores de semillas y hornos del nivel 1 al 10, mejorados en el altar del nivel anterior.
-- Cristales de infusión por nivel (el Master Infusion Crystal también sirve en su lugar) y una receta nueva del Master Infusion Crystal. Se reemplazan las recetas originales de cristales y esencias de Mystical Agriculture, Agradditions y Extended Tier.
-- Reglas de los altares por nivel para semillas, esencias, aumentos, equipo de esencia y objetos del despertar. El altar base solo hace las semillas de aire, tierra, fuego y agua, y se quitan las recetas de semillas en mesa de crafteo.
-- JEI: una categoría por nivel con su altar y sus pedestales como catalizadores, y los hornos y reprocesadores por nivel como catalizadores.
-- Una pestaña creativa de Mystical Agriculture, ordenada por tipo y nivel.
-- 64 cultivos extra de Mystical Agriculture (esencias nuevas de Extended Tier, polvo de alma y adoquín de piedra de alma). Las recetas de semilla y de reprocesado se generan por datagen y todas las semillas tienen el mismo grosor.
-- Plantas de AgriCraft ReReloaded para cada cultivo.
-- Workflow de CurseForge: el nombre del archivo es el del jar sin `.jar` y el metadata se envía como texto plano del formulario.
+### Changes
+-
 
-## 1.0.0 - 2026-10-22
+### Lineas de codigo cambiadas
++24245 −134
+
+## 🚀 [1.0.0-1.21.1] 22/10/2026 22:36
+
+### Additions
 
 First release.
 
@@ -82,14 +98,11 @@ First release.
 - Everything configurable in a single `config/umc.toml`, with a switch for each compatibility.
 - Texts in English and Spanish.
 
-## 1.0.0 (Español)
+### Fixes
+-
 
-Primera versión.
+### Changes
+-
 
-- Hombres lobo, vampiros y cazadores para Enchanted: maldiciones, transformaciones que conservan tu skin con ojos brillantes, habilidades y debilidades nuevas, curas y mobs nuevos.
-- Ritos de nigromancia y demonología, un mundo espiritual con sueños, infusiones y aquelarres, y artesanía de brujas (familiares, ropa y plantas) con una guía dentro del juego.
-- Soporte de KubeJS para Enchanted (`EnchantedEvents` / `EnchantedStartup`), Thaumaturge, Applied Energistics 2, Advanced AE, Extended AE, Create, Generator Galore, Excessive Utilities y Functional Storage.
-- Create: recetas `item_application` y conversiones misteriosas que pueden ocurrir en el mundo con `.haunting()` o `.entity(...)`, visibles en JEI.
-- 54 cultivos extra de Mystical Agriculture con sus recetas de semilla y esencia.
-- Todo configurable en un solo `config/umc.toml`, con un interruptor por cada compatibilidad.
-- Textos en inglés y español.
+### Lineas de codigo cambiadas
++46900 −0

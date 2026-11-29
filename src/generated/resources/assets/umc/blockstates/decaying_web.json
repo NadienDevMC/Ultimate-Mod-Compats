@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "umc:block/decaying_web"
+    }
+  }
+}

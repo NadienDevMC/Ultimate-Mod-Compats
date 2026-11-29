@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "umc:mutant_wither_skeleton_blade"
+    },
+    "K": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:netherite_sword"
+    },
+    "T": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "KBK",
+    "NSN",
+    " T "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:witherbane_cleaver"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:lucky_roulette_charm"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "umc:mutant_joanfo_core"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "R": {
+      "item": "minecraft:rabbit_foot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "GRG",
+    "NCN",
+    "GSG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:lucky_roulette_charm"
+  }
+}

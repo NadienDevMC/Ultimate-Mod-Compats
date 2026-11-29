@@ -214,3 +214,38 @@ config="umc.mixins.json"
 
 [[mixins]]
 config="umc.client.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="mutantmonsters"
+    type="optional"
+    versionRange="[${mutantmonsters_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="ultimatebosses"
+    type="optional"
+    versionRange="[${ultimatebosses_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="twilightforest"
+    type="optional"
+    versionRange="[${twilightforest_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="playeranimator"
+    type="optional"
+    versionRange="[${playeranimator_version},)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="ftbteams"
+    type="optional"
+    versionRange="[${ftbteams_version},)"
+    ordering="AFTER"
+    side="BOTH"

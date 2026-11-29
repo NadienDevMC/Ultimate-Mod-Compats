@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "umc:mutant_husk",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_jungle_zombie",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_drowned",
+      "required": false
+    }
+  ]
+}

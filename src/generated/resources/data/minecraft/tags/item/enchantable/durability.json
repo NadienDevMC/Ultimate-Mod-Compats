@@ -1,0 +1,152 @@
+{
+  "values": [
+    {
+      "id": "umc:witherbane_cleaver",
+      "required": false
+    },
+    {
+      "id": "umc:frostbite_greatsword",
+      "required": false
+    },
+    {
+      "id": "umc:tusk_crusher",
+      "required": false
+    },
+    {
+      "id": "umc:marrow_longbow",
+      "required": false
+    },
+    {
+      "id": "umc:titan_chestplate",
+      "required": false
+    },
+    {
+      "id": "umc:endersoul_crown",
+      "required": false
+    },
+    {
+      "id": "umc:inferno_gauntlet",
+      "required": false
+    },
+    {
+      "id": "umc:phase_shell",
+      "required": false
+    },
+    {
+      "id": "umc:quicksand_scepter",
+      "required": false
+    },
+    {
+      "id": "umc:vinelash_whip",
+      "required": false
+    },
+    {
+      "id": "umc:alpha_howl_horn",
+      "required": false
+    },
+    {
+      "id": "umc:detonation_rod",
+      "required": false
+    },
+    {
+      "id": "umc:avalanche_cannon",
+      "required": false
+    },
+    {
+      "id": "umc:prowler_claws",
+      "required": false
+    },
+    {
+      "id": "umc:nightwing_scepter",
+      "required": false
+    },
+    {
+      "id": "umc:riptide_glaive",
+      "required": false
+    },
+    {
+      "id": "umc:broodweaver_spinneret",
+      "required": false
+    },
+    {
+      "id": "umc:devastator_maul",
+      "required": false
+    },
+    {
+      "id": "umc:echo_resonator",
+      "required": false
+    },
+    {
+      "id": "umc:chill_toxin_flask",
+      "required": false
+    },
+    {
+      "id": "umc:horn_of_the_dark_roar",
+      "required": false
+    },
+    {
+      "id": "umc:pikachu_attack_mace",
+      "required": false
+    },
+    {
+      "id": "umc:frostsong_staff",
+      "required": false
+    },
+    {
+      "id": "umc:mirror_ward_chestplate",
+      "required": false
+    },
+    {
+      "id": "umc:crown_of_herobrine",
+      "required": false
+    },
+    {
+      "id": "umc:berserker_greataxe",
+      "required": false
+    },
+    {
+      "id": "umc:fang_ring_grimoire",
+      "required": false
+    },
+    {
+      "id": "umc:builders_wrecking_hammer",
+      "required": false
+    },
+    {
+      "id": "umc:shadow_cloak_of_the_spy",
+      "required": false
+    },
+    {
+      "id": "umc:stalker_ender_fang",
+      "required": false
+    },
+    {
+      "id": "umc:pomeca_wither_staff",
+      "required": false
+    },
+    {
+      "id": "umc:lucky_roulette_charm",
+      "required": false
+    },
+    {
+      "id": "umc:alto_guiso_pot",
+      "required": false
+    },
+    {
+      "id": "umc:chrono_amethyst_clock",
+      "required": false
+    },
+    {
+      "id": "umc:haymaker_scythe",
+      "required": false
+    },
+    {
+      "id": "umc:cactus_thorn_leggings",
+      "required": false
+    },
+    {
+      "id": "umc:elder_tide_spear",
+      "required": false
+    }
+  ]
+}

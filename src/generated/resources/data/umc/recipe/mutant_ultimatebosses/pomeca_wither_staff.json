@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:pomeca_wither_staff"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "C": {
+      "item": "umc:mutant_srnadien_core"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "W": {
+      "item": "minecraft:wither_skeleton_skull"
+    }
+  },
+  "pattern": [
+    "WSW",
+    "NCN",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:pomeca_wither_staff"
+  }
+}

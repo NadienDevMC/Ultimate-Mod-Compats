@@ -2,6 +2,18 @@
   "replace": false,
   "values": [
     "umc:ghost",
-    "umc:imp"
+    "umc:imp",
+    {
+      "id": "umc:mutant_blaze",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_iron_golem",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_bat",
+      "required": false
+    }
   ]
 }

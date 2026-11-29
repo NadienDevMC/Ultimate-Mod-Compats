@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "umc:mutant_axolotl",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_drowned",
+      "required": false
+    }
+  ]
+}

@@ -89,6 +89,13 @@ repositories {
         url = 'https://maven.architectury.dev/'
     }
     maven {
+        name = 'FTB'
+        url = 'https://maven.ftb.dev/releases'
+        content {
+            includeGroup 'dev.ftb.mods'
+        }
+    }
+    maven {
         name = 'Curios'
         url = 'https://maven.theillusivec4.top/'
         content {
@@ -157,11 +164,29 @@ repositories {
             includeGroup 'com.tterrag.registrate'
         }
     }
+    // JitPack: com.github.rtyley, Thaumaturge Tech Compats, Ultimate Armoury y Ultimate Bosses (mods propios), Re:Avaritia,
+    // AllTheModium, AllTheCompressed, AdvancedAE, ExtendedAE, Glodium, Aaron, Excessive Utilities y Functional Storage
     maven {
         name = 'JitPack'
         url = 'https://jitpack.io'
         content {
             includeGroup 'com.github.rtyley'
+            includeGroup 'com.github.NadienDevMC'
+            includeGroup 'com.github.Nova-Committee'
+            includeGroup 'com.github.AllTheMods'
+            includeGroup 'com.github.Pdiddy973'
+            includeGroup 'com.github.pedroksl'
+            includeGroup 'com.github.GlodBlock'
+            includeGroup 'com.github.Berry-Club'
+            includeGroup 'com.github.Buuz135'
+        }
+    }
+
+    maven {
+        name = 'Fuzs'
+        url = 'https://raw.githubusercontent.com/Fuzss/modresources/main/maven/'
+        content {
+            includeGroup 'fuzs.puzzleslib'
         }
     }
 
@@ -170,6 +195,22 @@ repositories {
         url = 'https://modmaven.dev/'
         content {
             includeGroup 'mekanism'
+        }
+    }
+
+    maven {
+        name = 'Tamaized'
+        url = 'https://maven.tamaized.com/releases'
+        content {
+            includeGroup 'team-twilight'
+        }
+    }
+
+    maven {
+        name = 'KosmX'
+        url = 'https://maven.kosmx.dev/'
+        content {
+            includeGroup 'dev.kosmx.player-anim'
         }
     }
 
@@ -195,81 +236,192 @@ dependencies {
             }
         }
     }
+
+    // NeoForge
     implementation "net.neoforged:neoforge:${neo_version}"
 
-    // Maven oficial
+    // fractal 
+    implementation("de.dafuqs:Fractal:${fractal_maven_version}") { transitive = false }
+
+    // geckolib
+    compileOnly "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
+    optionalRuntime("software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_runtime_version}") { transitive = false }
+
+    // jei
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    optionalRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+
+    // enchanted: witchcraft
     compileOnly("net.favouriteless.enchanted:enchanted-neoforge-${minecraft_version}:${enchanted_version}") {
         exclude group: "software.bernie.geckolib"
     }
     optionalRuntime("net.favouriteless.enchanted:enchanted-neoforge-${minecraft_version}:${enchanted_version}") {
         exclude group: "software.bernie.geckolib"
     }
-    implementation("de.dafuqs:Fractal:${fractal_maven_version}") { transitive = false }
-    compileOnly "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
 
-    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
-    optionalRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
-
+    // kubejs
     compileOnly "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
-    compileOnly "dev.latvian.mods:rhino:${rhino_version}"
     optionalRuntime "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
+
+    // rhino
+    compileOnly "dev.latvian.mods:rhino:${rhino_version}"
     optionalRuntime "dev.latvian.mods:rhino:${rhino_version}"
+
+    // architectury api
     optionalRuntime("dev.architectury:architectury-neoforge:${architectury_version}") { transitive = false }
 
-    optionalRuntime("software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_runtime_version}") { transitive = false }
+    // titanium 
+    compileOnly("com.hrznstudio:titanium:${titanium_version}") { transitive = false }
     optionalRuntime("com.hrznstudio:titanium:${titanium_version}") { transitive = false }
+
+    // curios api
     optionalRuntime("top.theillusivec4.curios:curios-neoforge:${curios_version}") { transitive = false }
+
+    // kotlin for forge
     optionalRuntime "thedarkcolour:kotlinforforge-neoforge:${kotlinforforge_version}"
 
+    // mystical agriculture
     compileOnly("com.blakebr0.mysticalagriculture:MysticalAgriculture:1.21.1-${mysticalagriculture_version}") { transitive = false }
-    compileOnly("com.blakebr0.cucumber:Cucumber:1.21.1-${cucumber_version}") { transitive = false }
     optionalRuntime("com.blakebr0.mysticalagriculture:MysticalAgriculture:1.21.1-${mysticalagriculture_version}") { transitive = false }
+
+    // cucumber
+    compileOnly("com.blakebr0.cucumber:Cucumber:1.21.1-${cucumber_version}") { transitive = false }
     optionalRuntime("com.blakebr0.cucumber:Cucumber:1.21.1-${cucumber_version}") { transitive = false }
+
+    // mystical agradditions
     optionalRuntime("com.blakebr0.mysticalagradditions:MysticalAgradditions:1.21.1-${mysticalagradditions_version}") { transitive = false }
 
+    // applied energistics 2
     optionalRuntime("org.appliedenergistics:appliedenergistics2:${ae2_version}") { transitive = false }
+
+    // guideme
     optionalRuntime("org.appliedenergistics:guideme:${guideme_version}") { transitive = false }
 
+    // create
     optionalRuntime("com.simibubi.create:create-${minecraft_version}:${create_maven_version}") { transitive = false }
+
+    // registrate
     optionalRuntime("com.tterrag.registrate:Registrate:${registrate_version}") { transitive = false }
+
+    // ponder
     optionalRuntime("net.createmod.ponder:ponder-neoforge:${ponder_version}") { transitive = false }
+
+    // flywheel
     optionalRuntime("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}") { transitive = false }
+
+    // vanillin
     optionalRuntime("dev.engine-room.vanillin:vanillin-neoforge-${minecraft_version}:${vanillin_version}") { transitive = false }
 
+    // ender io
     compileOnly("com.enderio:enderio:${enderio_version}") { transitive = false }
+    optionalRuntime("com.enderio:enderio:${enderio_version}") { transitive = false }
+
+    // endercore
     compileOnly("com.enderio:endercore:${endercore_version}") { transitive = false }
-    compileOnly("com.hrznstudio:titanium:${titanium_version}") { transitive = false }
+
+    // mekanism
     compileOnly("mekanism:Mekanism:${mekanism_version}") { transitive = false }
     optionalRuntime("mekanism:Mekanism:${mekanism_version}") { transitive = false }
+
+    // industrial foregoing
     compileOnly("com.buuz135:industrialforegoing:${industrialforegoing_version}") { transitive = false }
-    compileOnly("com.hollingsworth.ars_nouveau:ars_nouveau-${minecraft_version}:${ars_nouveau_maven_version}") { transitive = false }
-    compileOnly("org.zeith.solarflux:SolarFluxReborn-1.21.1:${solarflux_version}") { transitive = false }
-    compileOnly("org.zeith.hammerlib:HammerLib-1.21:${hammerlib_version}") { transitive = false }
-    optionalRuntime("org.zeith.solarflux:SolarFluxReborn-1.21.1:${solarflux_version}") { transitive = false }
-    optionalRuntime("org.zeith.hammerlib:HammerLib-1.21:${hammerlib_version}") { transitive = false }
-    optionalRuntime("com.enderio:enderio:${enderio_version}") { transitive = false }
     optionalRuntime("com.buuz135:industrialforegoing:${industrialforegoing_version}") { transitive = false }
+
+    // ars nouveau
+    compileOnly("com.hollingsworth.ars_nouveau:ars_nouveau-${minecraft_version}:${ars_nouveau_maven_version}") { transitive = false }
     optionalRuntime("com.hollingsworth.ars_nouveau:ars_nouveau-${minecraft_version}:${ars_nouveau_maven_version}") { transitive = false }
+
+    // patchouli
     optionalRuntime("vazkii.patchouli:Patchouli:${patchouli_version}") { transitive = false }
 
-    // CurseMaven: mods sin Maven oficial, siempre al final
-    optionalRuntime "curse.maven:allthemodium-${allthemodium_id}:${allthemodium_file_id}"
-    optionalRuntime "curse.maven:allthecompressed-${allthecompressed_id}:${allthecompressed_file_id}"
+    // solar flux reborn
+    compileOnly("org.zeith.solarflux:SolarFluxReborn-1.21.1:${solarflux_version}") { transitive = false }
+    optionalRuntime("org.zeith.solarflux:SolarFluxReborn-1.21.1:${solarflux_version}") { transitive = false }
+
+    // hammerlib
+    compileOnly("org.zeith.hammerlib:HammerLib-1.21:${hammerlib_version}") { transitive = false }
+    optionalRuntime("org.zeith.hammerlib:HammerLib-1.21:${hammerlib_version}") { transitive = false }
+
+    // puzzles lib (lo pide mutant monsters)
+    compileOnly("fuzs.puzzleslib:puzzleslib-neoforge:${puzzleslib_version}") { transitive = false }
+    optionalRuntime("fuzs.puzzleslib:puzzleslib-neoforge:${puzzleslib_version}") { transitive = false }
+
+    // ftb teams
+    compileOnly("dev.ftb.mods:ftb-teams-neoforge:${ftbteams_version}") { transitive = false }
+    optionalRuntime("dev.ftb.mods:ftb-teams-neoforge:${ftbteams_version}") { transitive = false }
+
+    // ftb library
+    compileOnly("dev.ftb.mods:ftb-library-neoforge:${ftblibrary_version}") { transitive = false }
+    optionalRuntime("dev.ftb.mods:ftb-library-neoforge:${ftblibrary_version}") { transitive = false }
+
+    // twilight forest (mismo jar que el 4.8.3345 de CurseForge)
+    compileOnly("team-twilight:twilightforest:${twilightforest_version}:universal") { transitive = false }
+    optionalRuntime("team-twilight:twilightforest:${twilightforest_version}:universal") { transitive = false }
+
+    // player animator
+    compileOnly("dev.kosmx.player-anim:player-animation-lib-forge:${playeranimator_version}") { transitive = false }
+    optionalRuntime("dev.kosmx.player-anim:player-animation-lib-forge:${playeranimator_version}") { transitive = false }
+
+    // thaumaturge tech compats (mod propio; semillas de sus lingotes)
+    optionalRuntime("com.github.NadienDevMC:Thaumaturge-Tech-Compats:${thaumaturgetechcompats_version}") { transitive = false }
+
+    // re:avaritia (mismo jar que el 1.4.4 de CurseForge; lo pide thaumaturge tech compats)
+    optionalRuntime("com.github.Nova-Committee:Re-Avaritia:${re_avaritia_version}") { transitive = false }
+
+    // allthemodium (mismo jar que el 3.2.1 de CurseForge)
+    optionalRuntime("com.github.AllTheMods:AllTheModium:${allthemodium_jitpack_version}") { transitive = false }
+
+    // allthecompressed (mismo jar que el 4.4.0 de CurseForge)
+    optionalRuntime("com.github.Pdiddy973:AllTheCompressed:${allthecompressed_jitpack_version}") { transitive = false }
+
+    // advanced ae (mismo jar que el 1.6.12 de CurseForge)
+    optionalRuntime("com.github.pedroksl:AdvancedAE:${advancedae_jitpack_version}") { transitive = false }
+
+    // extended ae (mismo jar que el 2.2.41 de CurseForge)
+    optionalRuntime("com.github.GlodBlock:ExtendedAE:${extendedae_jitpack_version}") { transitive = false }
+
+    // glodium (mismo jar que el 2.2 de CurseForge; lo pide extended ae)
+    optionalRuntime("com.github.GlodBlock:Glodium:${glodium_version}") { transitive = false }
+
+    // aaron (mismo jar que el 1.21.0-build.39 de CurseForge; lo pide excessive utilities)
+    optionalRuntime("com.github.Berry-Club:aaron-lib:${aaron_version}") { transitive = false }
+
+    // excessive utilities (mismo jar que el 1.10.0 de CurseForge)
+    optionalRuntime("com.github.Berry-Club:Excessive-Utilities:${excessive_utilities_jitpack_version}") { transitive = false }
+
+    // ultimate armoury: tools and weapons (mod propio; mismo jar que el 2.0.15 de CurseForge)
+    optionalRuntime("com.github.NadienDevMC:Ultimate-Armor-Tools-And-Weapons:${ultimatearmoury_jitpack_version}") { transitive = false }
+
+    // functional storage (mismo jar que el 1.5.8 de CurseForge)
+    compileOnly("com.github.Buuz135:FunctionalStorage:${functionalstorage_jitpack_version}") { transitive = false }
+    optionalRuntime("com.github.Buuz135:FunctionalStorage:${functionalstorage_jitpack_version}") { transitive = false }
+
+    // ultimate bosses (mod propio; mismo jar que el 1.0 de CurseForge)
+    compileOnly("com.github.NadienDevMC:Ultimate-Bosses:${ultimatebosses_jitpack_version}") { transitive = false }
+    optionalRuntime("com.github.NadienDevMC:Ultimate-Bosses:${ultimatebosses_jitpack_version}") { transitive = false }
+
+    // xycraft core
     optionalRuntime "curse.maven:xycraft-${xycraft_core_id}:${xycraft_core_file_id}"
+
+    // xycraft world
     optionalRuntime "curse.maven:xycraft-world-${xycraft_world_id}:${xycraft_world_file_id}"
-    optionalRuntime "curse.maven:advancedae-${advancedae_id}:${advancedae_file_id}"
-    optionalRuntime "curse.maven:extendedae-${extendedae_id}:${extendedae_file_id}"
-    optionalRuntime "curse.maven:glodium-${glodium_id}:${glodium_file_id}"
-    optionalRuntime "curse.maven:aaron-${aaron_id}:${aaron_file_id}"
-    optionalRuntime "curse.maven:excessive-utilities-${excessive_utilities_id}:${excessive_utilities_file_id}"
-    optionalRuntime "curse.maven:functional-storage-${functionalstorage_id}:${functionalstorage_file_id}"
+
+    // generator galore
     optionalRuntime "curse.maven:generator-galore-${generatorgalore_id}:${generatorgalore_file_id}"
+
+    // lithostitched
     optionalRuntime "curse.maven:lithostitched-${lithostitched_id}:${lithostitched_file_id}"
+
+    // mystical extended tier
     optionalRuntime "curse.maven:mystical-extended-tier-${mysticalextendedtier_id}:${mysticalextendedtier_file_id}"
-    compileOnly "curse.maven:functional-storage-${functionalstorage_id}:${functionalstorage_file_id}"
+
+    // thaumaturge
     compileOnly "curse.maven:thaumaturge-${thaumaturge_id}:${thaumaturge_file_id}"
     optionalRuntime "curse.maven:thaumaturge-${thaumaturge_id}:${thaumaturge_file_id}"
-    optionalRuntime "curse.maven:ultimate-armoury-tools-and-weapons-${ultimatearmoury_id}:${ultimatearmoury_file_id}"
+
+    // mutant monsters
+    compileOnly "curse.maven:mutant-monsters-${mutantmonsters_id}:${mutantmonsters_file_id}"
+    optionalRuntime "curse.maven:mutant-monsters-${mutantmonsters_id}:${mutantmonsters_file_id}"
 }
 
 tasks.withType(ProcessResources).configureEach {
@@ -296,6 +448,11 @@ tasks.withType(ProcessResources).configureEach {
         functionalstorage_version: functionalstorage_version,
         thaumaturge_version: thaumaturge_version,
         ultimatearmoury_version: ultimatearmoury_version,
+        mutantmonsters_version: mutantmonsters_version,
+        ultimatebosses_version: ultimatebosses_version,
+        twilightforest_version: twilightforest_version,
+        playeranimator_version: playeranimator_version,
+        ftbteams_version: ftbteams_version,
         enderio_version: enderio_version,
         solarflux_version: solarflux_version,
         hammerlib_version: hammerlib_version,

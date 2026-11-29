@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": {
+      "item": "minecraft:dragon_breath"
+    },
+    "H": {
+      "item": "umc:three_headed_draconic_heart"
+    },
+    "N": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "S": {
+      "item": "umc:end_hydra_scale"
+    }
+  },
+  "pattern": [
+    "SDS",
+    "SHS",
+    "SNS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:end_hydra_chestplate"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "umc:witherbane_cleaver",
+      "required": false
+    },
+    {
+      "id": "umc:frostbite_greatsword",
+      "required": false
+    },
+    {
+      "id": "umc:prowler_claws",
+      "required": false
+    },
+    {
+      "id": "umc:riptide_glaive",
+      "required": false
+    },
+    {
+      "id": "umc:devastator_maul",
+      "required": false
+    },
+    {
+      "id": "umc:pikachu_attack_mace",
+      "required": false
+    },
+    {
+      "id": "umc:stalker_ender_fang",
+      "required": false
+    },
+    {
+      "id": "umc:haymaker_scythe",
+      "required": false
+    },
+    {
+      "id": "umc:elder_tide_spear",
+      "required": false
+    }
+  ]
+}

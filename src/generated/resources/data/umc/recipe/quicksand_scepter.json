@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:breeze_rod"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "H": {
+      "item": "umc:mutant_husk_sandheart"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "pattern": [
+    "EHE",
+    " B ",
+    " N "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:quicksand_scepter"
+  }
+}

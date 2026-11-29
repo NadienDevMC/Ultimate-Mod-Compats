@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "umc:tusk_crusher",
+      "required": false
+    },
+    {
+      "id": "umc:berserker_greataxe",
+      "required": false
+    }
+  ]
+}

@@ -19,6 +19,16 @@ import nadiendev.umc.datagen.providers.MysticalAgricultureDataGenRecipesCompat;
 import nadiendev.umc.datagen.providers.AgriCraftDataGenPlantsCompat;
 import nadiendev.umc.datagen.providers.MysticalAgricultureDataGenTagsCompat;
 import nadiendev.umc.datagen.providers.SolarFluxDataGenCompat;
+import nadiendev.umc.datagen.providers.MutantsDataGenCompat;
+import nadiendev.umc.datagen.providers.MutantUltimateBossesDataGen;
+import nadiendev.umc.datagen.providers.MutantCreaturesDataGen;
+import nadiendev.umc.datagen.providers.MutantCreatureEndgameDataGen;
+import nadiendev.umc.datagen.providers.MutantCatBatDataGen;
+import nadiendev.umc.datagen.providers.MutantDrownedSpiderDataGen;
+import nadiendev.umc.datagen.providers.MutantRavagerWardenDataGen;
+import nadiendev.umc.datagen.providers.InfinityGauntletDataGen;
+import nadiendev.umc.datagen.providers.MutantBossesDataGen;
+import nadiendev.umc.datagen.providers.MutantTwilightBossesDataGen;
 import nadiendev.umc.datagen.providers.SpiritData;
 import nadiendev.umc.datagen.providers.ThaumaturgeDataGenCompat;
 import nadiendev.umc.datagen.providers.UmcBlockLoot;
@@ -45,7 +55,7 @@ public final class UMCDataGenerators {
 
     private static final List<String> LOCALES = List.of("en_us", "es_ar", "es_mx", "es_es");
 
-    private static final List<DataModule> MODULES = List.of(new CoreData(), new CreaturesData(), new SpiritData(), new CraftingData(), new MysticalAgricultureDataGenLangCompat(), new MysticalAgricultureDataGenModelsCompat(), new MysticalAgricultureDataGenRecipesCompat(), new MysticalAgricultureDataGenTagsCompat(), new AgriCraftDataGenPlantsCompat(), new EnderIoDataGenLangCompat(), new EnderIoDataGenModelsCompat(), new EnderIoDataGenRecipesCompat(), new ForegoingDataGenCompat(), new ThaumaturgeDataGenCompat(), new ArsNouveauDataGenCompat(), new SolarFluxDataGenCompat(), new FunctionalStorageDataGenCompat());
+    private static final List<DataModule> MODULES = List.of(new CoreData(), new CreaturesData(), new SpiritData(), new CraftingData(), new MysticalAgricultureDataGenLangCompat(), new MysticalAgricultureDataGenModelsCompat(), new MysticalAgricultureDataGenRecipesCompat(), new MysticalAgricultureDataGenTagsCompat(), new AgriCraftDataGenPlantsCompat(), new EnderIoDataGenLangCompat(), new EnderIoDataGenModelsCompat(), new EnderIoDataGenRecipesCompat(), new ForegoingDataGenCompat(), new ThaumaturgeDataGenCompat(), new ArsNouveauDataGenCompat(), new SolarFluxDataGenCompat(), new FunctionalStorageDataGenCompat(), new MutantsDataGenCompat(), new MutantCreaturesDataGen(), new MutantCreatureEndgameDataGen(), new MutantCatBatDataGen(), new MutantDrownedSpiderDataGen(), new MutantRavagerWardenDataGen(), new InfinityGauntletDataGen(), new MutantBossesDataGen(), new MutantTwilightBossesDataGen(), new MutantUltimateBossesDataGen());
 
     private UMCDataGenerators() {
     }

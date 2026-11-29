@@ -1,5 +1,13 @@
 {
   "values": [
-    "umc:witch_hat"
+    "umc:witch_hat",
+    {
+      "id": "umc:endersoul_crown",
+      "required": false
+    },
+    {
+      "id": "umc:crown_of_herobrine",
+      "required": false
+    }
   ]
 }

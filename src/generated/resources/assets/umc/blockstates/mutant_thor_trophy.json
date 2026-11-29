@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "umc:block/mutant_thor_trophy",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "umc:block/mutant_thor_trophy"
+    },
+    "facing=south": {
+      "model": "umc:block/mutant_thor_trophy",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "umc:block/mutant_thor_trophy",
+      "y": 270
+    }
+  }
+}

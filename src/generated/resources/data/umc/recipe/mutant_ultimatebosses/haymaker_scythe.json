@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:haymaker_scythe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "umc:mutant_mushashi_core"
+    },
+    "G": {
+      "item": "minecraft:golden_carrot"
+    },
+    "H": {
+      "item": "minecraft:hay_block"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "X": {
+      "item": "minecraft:netherite_hoe"
+    }
+  },
+  "pattern": [
+    "GCG",
+    "NXN",
+    "HSH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:haymaker_scythe"
+  }
+}

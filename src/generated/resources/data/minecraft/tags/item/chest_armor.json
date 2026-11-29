@@ -1,6 +1,14 @@
 {
   "values": [
     "umc:witch_robe",
-    "umc:witch_cloak"
+    "umc:witch_cloak",
+    {
+      "id": "umc:titan_chestplate",
+      "required": false
+    },
+    {
+      "id": "umc:mirror_ward_chestplate",
+      "required": false
+    }
   ]
 }

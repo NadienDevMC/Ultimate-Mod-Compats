@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "geckolib"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:breeze_rod"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "T": {
+      "item": "minecraft:nether_star"
+    },
+    "W": {
+      "item": "umc:mutant_bat_wing"
+    }
+  },
+  "pattern": [
+    "EWE",
+    "NBN",
+    " T "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:nightwing_scepter"
+  }
+}

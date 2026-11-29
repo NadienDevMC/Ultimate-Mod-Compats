@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:beacon"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "S": {
+      "item": "umc:end_hydra_scale"
+    }
+  },
+  "pattern": [
+    " S ",
+    "NBN",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:mutant_star"
+  }
+}

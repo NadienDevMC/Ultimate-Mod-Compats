@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:alto_guiso_pot"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "umc:mutant_goten_core"
+    },
+    "D": {
+      "item": "minecraft:dragon_breath"
+    },
+    "M": {
+      "item": "minecraft:suspicious_stew"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "MDM",
+    "NCN",
+    "MSM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:alto_guiso_pot"
+  }
+}

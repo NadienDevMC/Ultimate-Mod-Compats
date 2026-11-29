@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": {
+      "item": "twilightforest:lifedrain_scepter"
+    },
+    "P": {
+      "item": "umc:archnecromancer_phylactery"
+    },
+    "R": {
+      "item": "twilightforest:lich_trophy"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "Z": {
+      "item": "twilightforest:zombie_scepter"
+    }
+  },
+  "pattern": [
+    "LPZ",
+    " S ",
+    " R "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:scepter_of_the_mutant_legion"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "umc:mutant_wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_blaze",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_shulker",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_husk",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_hoglin",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_jungle_zombie",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_iron_golem",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_wolf",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_axolotl",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_cat",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_bat",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_drowned",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_spider",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_ravager",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_warden",
+      "required": false
+    }
+  ]
+}

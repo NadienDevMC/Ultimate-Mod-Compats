@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:cactus_thorn_leggings"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "umc:mutant_arrivedbog_core"
+    },
+    "D": {
+      "item": "minecraft:dragon_breath"
+    },
+    "L": {
+      "item": "minecraft:netherite_leggings"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "T": {
+      "item": "minecraft:cactus"
+    }
+  },
+  "pattern": [
+    "TCT",
+    "DLD",
+    "TST"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:cactus_thorn_leggings"
+  }
+}

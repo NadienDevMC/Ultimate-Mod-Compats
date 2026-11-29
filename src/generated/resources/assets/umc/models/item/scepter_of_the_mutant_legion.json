@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "umc:item/scepter_of_the_mutant_legion"
+  }
+}

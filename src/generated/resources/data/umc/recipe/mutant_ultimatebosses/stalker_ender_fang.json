@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:stalker_ender_fang"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "umc:mutant_herobrine_stalker_core"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "K": {
+      "item": "ultimatebosses:cursed_diamond"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "W": {
+      "item": "minecraft:netherite_sword"
+    },
+    "Y": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "pattern": [
+    "YSY",
+    "ECE",
+    "KWK"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:stalker_ender_fang"
+  }
+}

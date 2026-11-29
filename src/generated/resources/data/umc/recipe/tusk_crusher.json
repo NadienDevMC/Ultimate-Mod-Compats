@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:netherite_axe"
+    },
+    "C": {
+      "item": "minecraft:heavy_core"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "T": {
+      "item": "umc:mutant_hoglin_tusk"
+    }
+  },
+  "pattern": [
+    "NTN",
+    "NAN",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:tusk_crusher"
+  }
+}

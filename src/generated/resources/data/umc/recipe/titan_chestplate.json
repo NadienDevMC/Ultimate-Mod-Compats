@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "umc:mutant_titan_core"
+    },
+    "C": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "H": {
+      "item": "minecraft:heavy_core"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "NCN",
+    "IHI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:titan_chestplate"
+  }
+}

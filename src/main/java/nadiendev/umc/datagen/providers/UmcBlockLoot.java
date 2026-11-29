@@ -26,10 +26,15 @@ public class UmcBlockLoot extends BlockLootSubProvider {
         modules.forEach(module -> module.blockLoot(this));
     }
 
+    /**
+     * The blocks of this mod that got a table here. Some compatibilities write their block tables as plain JSON (with
+     * the conditions of their mod) or drop nothing on purpose, so a block without a table here is not an error.
+     */
     @Override
     protected Iterable<Block> getKnownBlocks() {
         return StreamSupport.stream(BuiltInRegistries.BLOCK.spliterator(), false)
                 .filter(block -> BuiltInRegistries.BLOCK.getKey(block).getNamespace().equals(UltimateModCompats.MODID))
+                .filter(block -> map.containsKey(block.getLootTable()))
                 .toList();
     }
 

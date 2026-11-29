@@ -13,6 +13,7 @@ import nadiendev.umc.core.witchcraft.WitchcraftDisabledData;
 import nadiendev.umc.core.witchcraft.WitchcraftModule;
 import nadiendev.umc.mysticalagriculture.tier.TierAltarRegistry;
 import nadiendev.umc.solarflux.SolarFluxRegistry;
+import nadiendev.umc.mutants.MutantsRegistry;
 import nadiendev.umc.thaumaturge.ThaumaturgeRegistry;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
@@ -56,6 +57,10 @@ public class UltimateModCompats {
 
         if (CompatSwitches.enabled(CompatSwitches.FUNCTIONAL_STORAGE)) {
             FunctionalStorageRegistry.register(modBus);
+        }
+
+        if (CompatSwitches.enabled(CompatSwitches.MUTANTS)) {
+            MutantsRegistry.register(modBus);
         }
 
         container.registerConfig(ModConfig.Type.COMMON, UmcConfig.SPEC, UmcConfig.FILE);

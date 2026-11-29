@@ -4,6 +4,26 @@
     "umc:ghost",
     "umc:zombie_servant",
     "umc:skeleton_servant",
-    "umc:vampire"
+    "umc:vampire",
+    {
+      "id": "umc:mutant_wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_husk",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_jungle_zombie",
+      "required": false
+    },
+    {
+      "id": "umc:mutant_drowned",
+      "required": false
+    }
   ]
 }

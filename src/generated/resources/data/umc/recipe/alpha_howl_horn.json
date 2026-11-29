@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:bone_block"
+    },
+    "F": {
+      "item": "umc:mutant_alpha_fang"
+    },
+    "G": {
+      "item": "minecraft:goat_horn"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "T": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "BFB",
+    "NGN",
+    "BTB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:alpha_howl_horn"
+  }
+}

@@ -73,3 +73,8 @@ tools/*
 run-minimal/
 run-isolated/
 recordatorio.md
+
+# working folders (texture previews, reviews and backups)
+/texturas-*/
+/backup-*/
+continuar.md

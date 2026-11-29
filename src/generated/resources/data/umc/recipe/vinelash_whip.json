@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "L": {
+      "item": "minecraft:lead"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "V": {
+      "item": "umc:mutant_overgrown_vine"
+    }
+  },
+  "pattern": [
+    " EV",
+    "NLE",
+    "NN "
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:vinelash_whip"
+  }
+}

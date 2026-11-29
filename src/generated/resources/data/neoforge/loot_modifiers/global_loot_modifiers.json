@@ -1,0 +1,15 @@
+{
+  "entries": [
+    "umc:endgame/creatures/mutant_wither_skeleton",
+    "umc:endgame/creatures/mutant_blaze",
+    "umc:endgame/creatures/mutant_shulker",
+    "umc:endgame/creatures/mutant_husk",
+    "umc:endgame/creatures/mutant_hoglin",
+    "umc:endgame/creatures/mutant_frozen_zombie",
+    "umc:endgame/creatures/mutant_jungle_zombie",
+    "umc:endgame/creatures/mutant_iron_golem",
+    "umc:endgame/creatures/mutant_wolf",
+    "umc:endgame/creatures/mutant_axolotl"
+  ],
+  "replace": false
+}

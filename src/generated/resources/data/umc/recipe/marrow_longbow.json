@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "M": {
+      "item": "umc:mutant_skeleton_marrow"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "W": {
+      "item": "minecraft:bow"
+    }
+  },
+  "pattern": [
+    "ENS",
+    "MWS",
+    "ENS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:marrow_longbow"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:shadow_cloak_of_the_spy"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "umc:mutant_herobrine_spy_core"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "K": {
+      "item": "ultimatebosses:cursed_diamond"
+    },
+    "M": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "MKM",
+    "ECE",
+    "MSM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:shadow_cloak_of_the_spy"
+  }
+}

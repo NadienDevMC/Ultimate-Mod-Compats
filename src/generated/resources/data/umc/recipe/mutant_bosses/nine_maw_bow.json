@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "twilightforest:fiery_blood"
+    },
+    "F": {
+      "item": "umc:primordial_hydra_fang"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "R": {
+      "item": "twilightforest:hydra_trophy"
+    },
+    "W": {
+      "item": "minecraft:bow"
+    }
+  },
+  "pattern": [
+    "BFB",
+    "NWN",
+    "BRB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:nine_maw_bow"
+  }
+}

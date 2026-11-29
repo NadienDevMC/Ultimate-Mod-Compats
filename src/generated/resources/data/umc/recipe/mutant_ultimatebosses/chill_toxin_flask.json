@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:chill_toxin_flask"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "umc:mutant_chill_core"
+    },
+    "D": {
+      "item": "minecraft:dragon_breath"
+    },
+    "F": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "FDF",
+    "NCN",
+    "FSF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:chill_toxin_flask"
+  }
+}

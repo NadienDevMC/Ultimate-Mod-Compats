@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ultimatebosses"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mutantmonsters"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "umc:berserker_greataxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:netherite_axe"
+    },
+    "C": {
+      "item": "umc:mutant_herobrine_warrior_core"
+    },
+    "K": {
+      "item": "ultimatebosses:cursed_diamond"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "KCK",
+    "KAK",
+    "NSN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "umc:berserker_greataxe"
+  }
+}
