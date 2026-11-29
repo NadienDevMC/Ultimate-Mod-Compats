@@ -1,5 +1,19 @@
 # ⚡ Ultimate Mod Compats — Changelog
 
+## 🚀 [1.0.4-1.21.1] 28/11/2026 23:25
+
+### Additions
+-
+
+### Fixes
+- Version 1.0.3 was never published because its build could not download Mystical Agriculture. 1.0.4 contains everything listed for 1.0.3.
+
+### Changes
+-
+
+### Lineas de codigo cambiadas
++18 −21
+
 ## 🚀 [1.0.3-1.21.1] 28/11/2026 22:55
 
 ### Additions

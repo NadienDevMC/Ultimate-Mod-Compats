@@ -103,15 +103,6 @@ repositories {
         }
     }
     maven {
-        name = 'BlakeBr0'
-        url = 'https://maven.blakesmods.com'
-        content {
-            includeGroup 'com.blakebr0.mysticalagriculture'
-            includeGroup 'com.blakebr0.mysticalagradditions'
-            includeGroup 'com.blakebr0.cucumber'
-        }
-    }
-    maven {
         name = 'Fractal'
         url = 'https://maven.is-immensely.gay/releases'
         content {
@@ -280,17 +271,6 @@ dependencies {
     // kotlin for forge
     optionalRuntime "thedarkcolour:kotlinforforge-neoforge:${kotlinforforge_version}"
 
-    // mystical agriculture
-    compileOnly("com.blakebr0.mysticalagriculture:MysticalAgriculture:1.21.1-${mysticalagriculture_version}") { transitive = false }
-    optionalRuntime("com.blakebr0.mysticalagriculture:MysticalAgriculture:1.21.1-${mysticalagriculture_version}") { transitive = false }
-
-    // cucumber
-    compileOnly("com.blakebr0.cucumber:Cucumber:1.21.1-${cucumber_version}") { transitive = false }
-    optionalRuntime("com.blakebr0.cucumber:Cucumber:1.21.1-${cucumber_version}") { transitive = false }
-
-    // mystical agradditions
-    optionalRuntime("com.blakebr0.mysticalagradditions:MysticalAgradditions:1.21.1-${mysticalagradditions_version}") { transitive = false }
-
     // applied energistics 2
     optionalRuntime("org.appliedenergistics:appliedenergistics2:${ae2_version}") { transitive = false }
 
@@ -399,6 +379,17 @@ dependencies {
     // ultimate bosses (mod propio; mismo jar que el 1.0 de CurseForge)
     compileOnly("com.github.NadienDevMC:Ultimate-Bosses:${ultimatebosses_jitpack_version}") { transitive = false }
     optionalRuntime("com.github.NadienDevMC:Ultimate-Bosses:${ultimatebosses_jitpack_version}") { transitive = false }
+
+    // mystical agriculture (maven.blakesmods.com ya no sirve los jars: CurseMaven)
+    compileOnly "curse.maven:mystical-agriculture-${mysticalagriculture_id}:${mysticalagriculture_file_id}"
+    optionalRuntime "curse.maven:mystical-agriculture-${mysticalagriculture_id}:${mysticalagriculture_file_id}"
+
+    // cucumber
+    compileOnly "curse.maven:cucumber-${cucumber_id}:${cucumber_file_id}"
+    optionalRuntime "curse.maven:cucumber-${cucumber_id}:${cucumber_file_id}"
+
+    // mystical agradditions
+    optionalRuntime "curse.maven:mystical-agradditions-${mysticalagradditions_id}:${mysticalagradditions_file_id}"
 
     // xycraft core
     optionalRuntime "curse.maven:xycraft-${xycraft_core_id}:${xycraft_core_file_id}"
