@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "umc:item/mystical/cobalt_crystal_shard_seeds"
+  }
+}

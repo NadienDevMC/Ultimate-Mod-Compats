@@ -1,5 +1,19 @@
 # ⚡ Ultimate Mod Compats — Changelog
 
+## 🚀 [1.0.5-1.21.1] 07/12/2026 16:41
+
+### Additions
+- 47 Mystical Agriculture crops for Void Miners Remastered and Ad Astra Planets: all their gems (including the Solar ones and the Umbraline Shard), the 23 planet ingots and the 7 crystal shards. Their seeds are made from the blocks (the Umbraline one from the shard) and they only load when their mod is installed.
+
+### Fixes
+-
+
+### Changes
+-
+
+### Lineas de codigo cambiadas
++12879 −1
+
 ## 🚀 [1.0.4-1.21.1] 28/11/2026 23:25
 
 ### Additions
